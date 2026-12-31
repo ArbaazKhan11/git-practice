@@ -1,3 +1,9 @@
 Company Reviews
 
 Users can submit reviews for companies.
+
+Review Guidelines
+
+1. Users must be registered to submit reviews.
+2. Users can submit only one review per company.
+3. Reviews can include a rating and written feedback.
